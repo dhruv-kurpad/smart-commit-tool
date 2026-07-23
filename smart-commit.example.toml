@@ -1,0 +1,10 @@
+# Example project config. Copy to .smart-commit.toml or
+# ~/.config/smart-commit/config.toml
+#
+# Environment variables override these values.
+
+model = "claude-haiku-4-5-20251001"
+style = "imperative"
+max_sentences = 2
+chunk_chars = 12000
+max_chunks = 8

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-commit"
+version = "0.1.0"
+description = "Global git commit wrapper that summarizes diffs and commits with an AI-generated message."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "python-dotenv>=1.0.0",
+    "tomli>=2.0.0; python_version < '3.11'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+smart-commit = "smart_commit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["smart_commit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
